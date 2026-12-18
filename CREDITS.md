@@ -9,6 +9,10 @@ All audio was made from scratch for this site with Python (numpy/scipy) by proce
 | music.mp3 | 80 s looping ambient bed in D minor (Dm–B♭–F–C pads, D drone, quiet taiko-style pulses), 96 kbps |
 | ui-hover.wav | Menu hover tick |
 | ui-click-v3.wav | Bright two-note rising menu-select blip (A6→E7, 170 ms), synthesized with numpy/scipy, CC0 |
+| officers-music.mp3 | Officer Manual background loop: 51.4 s seamless upbeat, triumphant anthem in D major (D–A–Bm–G / D–A–G–A, 112 BPM; horn pad chords, warm bass, arpeggiated harp/bell pulse, soaring lead motif, timpani + soft march snare), ~-15 LUFS, 128 kbps |
+| officers-unlock.wav | Officer Manual unlock fanfare: ascending D major horn/chime flourish (D4 → F#4 → A4, landing on a D major chord with high shimmer), 1.3 s |
 | clang-fallback.js | Base64 copies of the sfx (fallback only) |
 
 Generator script: vanguard-art-kit/audio/gen_audio.py
+
+Officers audio generator script: kept privately (same procedural numpy/scipy approach as gen_audio.py).
